@@ -1,0 +1,5 @@
+*.out
+*.vcd
+*_sweep.txt
+results/
+/error_plot.png
